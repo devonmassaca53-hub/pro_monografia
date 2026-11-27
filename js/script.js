@@ -621,9 +621,9 @@ function atualizarKPIs() {
 
 function initMap(id) {
   const map = L.map(id, { zoomControl: true, attributionControl: true }).setView([0, 0], 2);
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
-    attribution: '&copy; OpenStreetMap &copy; CartoDB',
-    subdomains: 'abcd',
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: '&copy; OpenStreetMap',
+    subdomains: 'abc',
     maxZoom: 19,
   }).addTo(map);
   return map;
